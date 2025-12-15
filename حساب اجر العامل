@@ -1,0 +1,13 @@
+#مشروع حساب الشغل
+lengthh=input("type length:\n")
+widthh=input("type width:\n")
+pricee=input("how much for 1 meter?:\n")
+length=float(lengthh)
+width=float(widthh)
+price=float(pricee)
+areaa=length*width
+area=str(areaa)
+money=areaa*price
+cash=str(money)
+print("area is:"+area)
+print("give the guy:"+cash)
